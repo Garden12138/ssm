@@ -15,13 +15,13 @@
 	http://www.springframework.org/schema/tx/spring-tx-2.5.xsd">
 
 	<!-- 扫描业务逻辑包-->
-	<context:component-scan base-package="com.tentcoo.controller.*"/>
+	<context:component-scan base-package="com.tentcoo.ssm.controller"/>
 	<!-- 业务逻辑层扫描 -->
-	<context:component-scan base-package="com.tentcoo.service" />
+	<context:component-scan base-package="com.tentcoo.ssm.service" />
 	<!-- 数据库访问层扫描 -->
-	<context:component-scan base-package="com.tentcoo.dao" />
+	<context:component-scan base-package="com.tentcoo.ssm.dao" />
 	<!-- MyBatis 框架支撑插件 -->
-	<context:component-scan base-package="com.tentcoo.base.mybatis"/>
+	<context:component-scan base-package="com.tentcoo.ssm.base.mybatis"/>
     
     <context:property-placeholder location="classpath:config/config.properties" />
      
