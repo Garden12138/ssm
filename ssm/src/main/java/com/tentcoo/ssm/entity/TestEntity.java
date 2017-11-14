@@ -27,4 +27,8 @@ public class TestEntity {
 	public void setName(String name) {
 		this.name = name;
 	}
+	@Override
+	public String toString() {
+		return "TestEntity [id=" + id + ", name=" + name + "]";
+	}
 }

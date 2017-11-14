@@ -11,8 +11,8 @@
 	</settings>
 	
 	<typeAliases>
-		<package name="com.tentcoo.entity" />
-		<package name="com.tentcoo.pojo" />
+		<package name="com.tentcoo.ssm.entity" />
+		<package name="com.tentcoo.ssm.pojo" />
 	</typeAliases>
 	
 </configuration>

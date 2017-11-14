@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd//mybatis-3-mapper.dtd">
+<mapper namespace="TestDao">
+    <insert id="addEntity" parameterType="TestEntity">
+        INSERT INTO tb_test(f_id,f_name) VALUES(#{id},#{name});
+    </insert>
+    
+    <delete id="deleteEntity" parameterType="String">
+        DELETE FROM tb_test WHERE f_id = #{id};
+    </delete>
+    
+    <update id="updateEntity" parameterType="TestEntity">
+        UPDATE tb_test SET f_name = #{name} WHERE f_id = #{id};
+    </update>
+    
+    <select id="queryEntity" parameterType="String" resultMap="queryEntityMapper">
+        SELECT f_id,f_name FROM tb_test WHERE f_id = #{id};
+    </select>
+    
+    <select id="queryEntityList" resultMap="queryEntityMapper">
+        SELECT f_id,f_name FROM tb_test;
+    </select>
+    
+    <resultMap type="TestEntity" id="queryEntityMapper">
+        <id property="id" column="f_id"/>
+        <result property="name" column="f_name"/>
+        <!--实体属性是关联对象时-->
+        <!--<association property="" column="" javaType="" select=""></association>-->
+    </resultMap>
+</mapper>
