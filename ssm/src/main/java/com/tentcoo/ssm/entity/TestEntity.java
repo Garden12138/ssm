@@ -11,6 +11,10 @@ public class TestEntity {
 		super();
 		this.id = id;
 		this.name = name;
+	}	
+	public TestEntity(String name) {
+		super();
+		this.name = name;
 	}
 	public TestEntity() {
 		super();

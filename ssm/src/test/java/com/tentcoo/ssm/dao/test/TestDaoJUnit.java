@@ -15,7 +15,7 @@ import com.tentcoo.ssm.dao.TestDao;
 import com.tentcoo.ssm.entity.TestEntity;
 @RunWith(SpringJUnit4ClassRunner.class)
 @ContextConfiguration(value = { "classpath:config/SpringMVC.xml" ,"classpath:config/SpringDatasource.xml"})
-public class TestJUnit {
+public class TestDaoJUnit {
 	
 	@Resource
 	private TestDao testDao;
